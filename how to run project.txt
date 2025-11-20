@@ -1,0 +1,12 @@
+open terinmal
+C:\Users\91961\.conda\envs\energymodel\python.exe -m streamlit run C:\Users\91961\AI-Energy-Bill-Predictor\app.py
+
+
+
+method-2
+1)conda activate energymodel
+2)C:\Users\91961\AI-Energy-Bill-Predictor\app.py
+
+
+
+C:\Users\91961\.conda\envs\energymodel\python.exe -m streamlit run C:\Users\91961\AI-Energy-Bill-Predictor\app.py
